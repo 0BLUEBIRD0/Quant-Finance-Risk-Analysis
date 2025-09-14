@@ -1,9 +1,29 @@
-__pycache__/ 
-*.pyc 
-.ipynb_checkpoints/ 
-.DS_Store 
-Thumbs.db 
-data/raw/* 
-!data/raw/README.md 
-reports/*.pdf 
-reports/*.docx 
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+.venv/
+env/
+venv/
+ENV/
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Data files
+data/raw/
+data/processed/*.npy
+data/processed/*.txt
+data/processed/*.csv
+!data/processed/aapl_msft_returns.csv   # keep the merged returns file
+
+# Reports (plots, outputs)
+reports/*.png
+reports/*.csv
+
+# OS junk
+.DS_Store
+Thumbs.db
+
